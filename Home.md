@@ -1,0 +1,4 @@
+### Programmer
+First things first. This is the programmer I'm using. It's a variation on the JDM style circuit, very minimalist. Components are not critical, just use common sense (or Ohm's law, whichever you prefer). The obvious downside is that it requires a COM port, something that new computers are typically not equipped with. If your motherboard has a serial port header, get that piece of flat cable with a DB-9 connector on it, sold under names similar to "PCI slot serial header" on eBay. If you don't have a computer with serial port, just get one on craigslist. It's cheaper than messing with adapters, expansion cards and such. Note that this circuit needs high RS-232 voltage levels to be able to program the micro so a USB-to-TTL-serial adapter will not work.
+
+[![Programmer schematics](http://i352.photobucket.com/albums/r341/ladipro/PIC_programmer.png)](http://i352.photobucket.com/albums/r341/ladipro/PIC_programmer.png)
