@@ -5,8 +5,8 @@ First things first. This is the programmer I'm using for PIC12F629. It's a varia
 
 The idea is simple. Programming clock and data is connected to RTS (connector pin 7) and DTR (pin 4), respectively. Data is also read via CTS (pin 8). The chip has one data line which alternates between low and high impedance mode, and we just use resistors to make this work. To enter programming mode, the PIC needs to see high voltage on its Vpp pin before Vdd is raised. Power comes from TXD (connector pin 3) and the delay is achieved by charging the capacitor. The zener clamps Vdd to ~5V.
 
-A few pictures of the physical construction. Get these prototype boards for cheap from [here](http://www.hobbyking.com/hobbyking/store/__39440__DIY_PCB_Bread_Board_42x25mm_4pcs_bag_USA_warehouse_.html).
+A few pictures of the physical construction. I got these prototype boards for cheap from [here](http://www.hobbyking.com/hobbyking/store/__39440__DIY_PCB_Bread_Board_42x25mm_4pcs_bag_USA_warehouse_.html).
 
 [![Programmer with cable and connector](http://i352.photobucket.com/albums/r341/ladipro/IMG_8023.jpg)](http://i352.photobucket.com/albums/r341/ladipro/IMG_8023.jpg)
 
-Yay for creative use of Cat 5e UTP! :)
+Yay for the creative use of Cat 5e UTP! :)
