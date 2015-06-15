@@ -12,3 +12,7 @@ A few pictures of the physical construction. I got these prototype boards for ch
 Yay for the creative use of Cat 5e UTP! :)
 
 [![Programmer close-up](http://i352.photobucket.com/albums/r341/ladipro/IMG_8031.jpg)](http://i352.photobucket.com/albums/r341/ladipro/IMG_8031.jpg)
+
+As for software, I have a great experience with [IC-Prog](http://www.ic-prog.com/).
+
+[![IC-Prog screenshot](http://i352.photobucket.com/albums/r341/ladipro/IC-Prog.png)](http://i352.photobucket.com/albums/r341/ladipro/IC-Prog.png)
