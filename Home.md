@@ -10,3 +10,5 @@ A few pictures of the physical construction. I got these prototype boards for ch
 [![Programmer with cable and connector](http://i352.photobucket.com/albums/r341/ladipro/IMG_8023.jpg)](http://i352.photobucket.com/albums/r341/ladipro/IMG_8023.jpg)
 
 Yay for the creative use of Cat 5e UTP! :)
+
+[![Programmer close-up](http://i352.photobucket.com/albums/r341/ladipro/IMG_8031.jpg)](http://i352.photobucket.com/albums/r341/ladipro/IMG_8031.jpg)
