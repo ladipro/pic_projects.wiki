@@ -1,5 +1,5 @@
 ### Programmer
-First things first. This is the programmer I'm using for PIC12F629. It's a variation on the JDM style circuit, very minimalist. Components are not critical, just use common sense (or Ohm's law, whichever you prefer). The obvious downside is that it requires a COM port, something that new computers are typically not equipped with. If your motherboard has a serial port header, get that piece of flat cable with a DB-9 connector on it, sold under names similar to "PCI slot serial header" on eBay. If you don't have a computer with serial port, just get one on craigslist. It's cheaper than messing with adapters, expansion cards and such. Note that this circuit needs high RS-232 voltage levels to be able to program the micro so USB-to-TTL-serial adapters will not work.
+First things first. This is the programmer I'm using for PIC12F629. It's a variation on the JDM style circuit, very minimalist. Components are not critical, just use common sense (or Ohm's law, whichever you prefer). The obvious downside is that it requires a COM port, something that new computers are typically not equipped with. If your motherboard has a serial port header, get that piece of flat cable with a DB-9 connector on it, sold under names similar to "PCI slot serial header" on eBay. If you don't have a computer with serial port, just get one on Craigslist. It's cheaper than messing with adapters, expansion cards and such. Note that this circuit needs high RS-232 voltage levels to be able to program the micro, so USB-to-TTL-serial adapters will not work.
 
 [![Programmer schematics](http://i352.photobucket.com/albums/r341/ladipro/PIC_programmer.png)](http://i352.photobucket.com/albums/r341/ladipro/PIC_programmer.png)
 
@@ -9,7 +9,7 @@ A few pictures of the physical construction. I got these prototype boards for ch
 
 [![Programmer with cable and connector](http://i352.photobucket.com/albums/r341/ladipro/IMG_8023.jpg)](http://i352.photobucket.com/albums/r341/ladipro/IMG_8023.jpg)
 
-Yay for the creative use of Cat 5e UTP! :)
+Yay for the creative use of Cat 5e UTP! :) I have both a DIP-8 socket and a SOIC-8 daughter board adapter there for maximum compatibility.
 
 [![Programmer close-up](http://i352.photobucket.com/albums/r341/ladipro/IMG_8031.jpg)](http://i352.photobucket.com/albums/r341/ladipro/IMG_8031.jpg)
 
