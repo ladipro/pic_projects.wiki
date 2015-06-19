@@ -14,7 +14,7 @@ My requirements were:
 
 ### Device analysis
 
-Here's a close-up of the bottom side (the top side with nothing but the through-hole buzzer is not interesting). Surely you will guess where those vias are going.
+Here's a close-up of the bottom side (the top side with nothing but the through-hole buzzer is not interesting).
 
 ![Lost model finder PCB close-up](http://i352.photobucket.com/albums/r341/ladipro/IMG_7979.jpg)
 
