@@ -1,5 +1,3 @@
-## Lost Model Finder Hack
-
 ### Problem definition
 
 I got a bunch of "lost model finder" devices from a friend. These can be bought for a very low price from overseas online stores, on eBay, etc. The device has two short pigtails with a male and female servo connectors. You plug the male in the receiver and optionally connect whatever was originally using this channel to the female part. You guess it, all three wires just pass-through. The device monitors the PWM signal and if it's not changing for some period of time, the onboard buzzer will start beeping at high volume.
