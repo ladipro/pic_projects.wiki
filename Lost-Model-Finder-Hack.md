@@ -8,7 +8,7 @@ I got a bunch of "lost model finder" devices from a friend. These can be bought 
 
 I tried using the device as is but it soon became annoying enough that I decided to modify it. First, for some reason the device beeps a couple times right after power-on. Second, the delay is way to short, around 25 seconds in the copies I got. It usually takes me way longer than that to carry the model to the flight line, resulting in more unnecessary annoying beeping.
 
-My requirements were:
+My requirements were:  
 1. Couple of short beeps on power-on to signal that the device is operational.  
 2. Beeping after ~15 seconds of no PWM. This is the "forgot to turn on the radio" case.  
 3. Beeping after ~15 minutes of unchanged PWM. This is the "forgot to turn off the model" case.  
