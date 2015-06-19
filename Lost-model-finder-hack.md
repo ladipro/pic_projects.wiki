@@ -22,7 +22,9 @@ There's a few things worth noting. Notice that the chip (unmarked by the way, pr
 
 ### Hack
 
-Luckily the unknown chip is pin compatible with PIC12F629. Pin compatible here means simply power because (almost) everything else is programmable. Check out the [data sheet](http://ww1.microchip.com/downloads/en/devicedoc/41190c.pdf). We have a choice of getting the PWM input from GP3 or GP4, and drive the buzzer with GP5.
+Luckily the unknown chip is pin compatible with PIC12F629. Pin compatible here means simply power because (almost) everything else is programmable. Check out the [data sheet](http://ww1.microchip.com/downloads/en/devicedoc/41190c.pdf). We have a choice of getting the PWM input from GP3 or GP4, and drive the buzzer with GP5. Here's the same device with the PIC swapped in.
+
+![Modified lost model finder PCB close-up](http://i352.photobucket.com/albums/r341/ladipro/IMG_7985.jpg)
 
 Software-wise, we set up interrupt-on-change on GP3. In the interrupt code, we measure PWM (the standard RC signals are positive, between 1 and 2 milliseconds long, and spaced somewhere between 10 and 30 milliseconds). 16-bit timer TMR1 with 1-microsecond resolution, i.e. no pre-scaler, is used for the measurement and all the business logic to figure out if and how we should be beeping is implemented in the ISR. Because the buzzer does not oscillate by itself, it needs to be actively driven at approximately 2.7 kHz to achieve maximum loudness. This means that we have a competing time-critical activity. Using a timer interrupt wouldn't fly here because both the IOC and timer interrupt need to be fairly precise, otherwise we would be losing PWM precision and/or introducing sound artifacts. The solution here is to simply do the beeping in the main loop, disable interrupts, and ignore the first falling edge on GP3 after re-enabling interrupts. The obvious downside is that we can't be beeping constantly, there have to be gaps to catch at least one full input pulse.
 
