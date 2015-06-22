@@ -21,4 +21,4 @@ The software side of things turned out to be more of a challenge. There are many
  6) 0 on, 32 off  
  7) n/a - constantly on  
 
-For 6. to be one step dimmer than 7, the entire cycle length should be about 64, resulting in 3906.25 / 64 = 61 Hz. This would work. Except that it's not quite possible to turn on 8 LEDs within one timer interrupt. That just won't fit in the 256 instruction cycles available.
+For 6 to be one step dimmer than 7, the entire cycle length should be about 64, resulting in 3906.25 / 64 = 61 Hz. This would work. Except that it's not quite possible to turn on 8 LEDs within one timer interrupt. That just won't fit in the 256 instruction cycles available.
