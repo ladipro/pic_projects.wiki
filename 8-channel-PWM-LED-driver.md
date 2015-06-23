@@ -35,3 +35,8 @@ What if we could work out a plan where within one interrupt at most one LED is t
  7) n/a - constantly on  
 
 PWM frequency is 3906.25 / 88 = 44.4 Hz, still satisfactory. Light effects are controlled with an R/C grade PWM signal (not to be confused with the LED PWM) of 1 to 2 millisecond duty cycle. Since we can't afford interrupt-on-change for the input PWM pin, which would mess up the LED timing, we simply poll the pin. It is precise enough for a simple on/off. All writes to the 8 bytes in RAM that hold the desired LED brightness are gated by a routine that  waits for the "right" moment in the cycle where such a change is safe. Otherwise there would be glitches. For example, if the first LED is at brightness 5 (i.e. scheduled to turn off at position 23) and the new desired intensity is 4, making this change at position 20 would mean that the LED would stay on until position 15 of the **next** cycle. Bad.
+
+### Demo
+In this video the program cycles through the three effects currently implemented in the main loop.
+
+[![IMAGE ALT TEXT HERE](http://i352.photobucket.com/albums/r341/ladipro/PWMLEDDriver_video.png)](https://youtu.be/cPveAlK6dzg)
