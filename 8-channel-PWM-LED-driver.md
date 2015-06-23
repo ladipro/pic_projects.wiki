@@ -8,6 +8,10 @@ Hardware is pretty straightforward. Out of the 6 GPIO pins on the PIC, one (GP3)
 
 [![LED driver schematics](http://i352.photobucket.com/albums/r341/ladipro/PIC_LED_driver.png)](http://i352.photobucket.com/albums/r341/ladipro/PIC_LED_driver.png)
 
+My construction is a bit of a routing fail. LEDs and the SMD resistors have been desoldered from a cheap 12V LED strip.
+
+[![LED driver construction](http://i352.photobucket.com/albums/r341/ladipro/IMG_8504.jpg)](http://i352.photobucket.com/albums/r341/ladipro/IMG_8504.jpg)
+
 ### Software
 
 The software side of things turned out to be more tricky. There are many constraints and the internal 4 MHz clock is just about enough to pull this off. Obviously, the PWM timing is critical here and I wanted it to run asynchronously with respect to the main light-effect logic to make the main loop simpler. The highest timer interrupt frequency that can be achieved with the internal clock is on TMR0 with 1:1 pre-scaler. The timer overflows every 256 ticks, which comes down to 3906.25 Hz interrupt rate. I was shooting for 8 brightness levels, from 0 (LED off) to 7 (LED on), and for a flicker-free PWM the on-off frequency should be at least about 50 Hz. The approximate LED on/off times for different brightness levels would then be:
