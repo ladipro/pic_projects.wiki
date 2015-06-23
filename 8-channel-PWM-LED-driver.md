@@ -10,7 +10,7 @@ Hardware is pretty straightforward. Out of the 6 GPIO pins on the PIC, one (GP3)
 
 My construction is a bit of a routing fail. LEDs and the SMD resistors have been desoldered from a cheap 12V LED strip.
 
-[![LED driver construction](http://i352.photobucket.com/albums/r341/ladipro/IMG_8504.jpg)](http://i352.photobucket.com/albums/r341/ladipro/IMG_8504.jpg)
+[![LED driver construction](http://i352.photobucket.com/albums/r341/ladipro/IMG_8505.jpg)](http://i352.photobucket.com/albums/r341/ladipro/IMG_8505.jpg)
 
 ### Software
 
