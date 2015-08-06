@@ -9,3 +9,6 @@ Nothing to see here, really. R1 limits the current flowing to and from the gate 
 [![FET driver schematics](http://i352.photobucket.com/albums/r341/ladipro/PIC_FET_driver.png)](http://i352.photobucket.com/albums/r341/ladipro/PIC_FET_driver.png)
 
 ### Software
+
+Straightforward! The biggest realization here was that TMR1 must be stopped before reading its value. Otherwise the read value may end up wrong.
+[https://github.com/ladipro/pic_projects/issues/1]
