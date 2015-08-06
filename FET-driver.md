@@ -4,7 +4,7 @@ The ability to turn on/off a high current load, that's it.
 
 ### Hardware
 
-Nothing to see here, really. R1 limits the current flowing to and from the gate which may be substantial in bigger FETs. R2 prevents the gate from "flapping in the breeze", especially important if the PIC is socketed and potentially not present in the circuit. C2 is an attempt to smooth out the output voltage in case some kind of PWM control is attempted.
+Nothing to see here, really. R1 limits the current flowing to and from the gate on transition, which may be substantial in bigger FETs. R2 prevents the gate from "flapping in the breeze", especially important if the PIC is socketed and potentially not present in the circuit. C2 is an attempt to smooth out the output voltage in case some kind of PWM control is attempted.
 
 [![FET driver schematics](http://i352.photobucket.com/albums/r341/ladipro/PIC_FET_driver.png)](http://i352.photobucket.com/albums/r341/ladipro/PIC_FET_driver.png)
 
